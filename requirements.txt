@@ -1,0 +1,15 @@
+# Discord Bot Dependencies
+discord.py==2.3.2
+python-dotenv==1.0.0
+
+# Database
+SQLAlchemy==2.0.23
+alembic==1.13.1
+
+# Minecraft Server Communication
+mcrcon==0.7.0
+
+# Utilities
+aiohttp==3.9.1
+python-dateutil==2.8.2
+pytz==2023.3
